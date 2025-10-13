@@ -2,14 +2,10 @@ package parrot;
 
 public class NorwegianParrot extends Parrot{
 
-    protected ParrotTypeEnum type;
-    protected int numberOfCoconuts;
     protected double voltage;
     protected boolean isNailed;
 
-    public NorwegianParrot(int numberOfCoconuts, double voltage, boolean isNailed) {
-        this.type = ParrotTypeEnum.NORWEGIAN_BLUE;
-        this.numberOfCoconuts = numberOfCoconuts;
+    public NorwegianParrot(double voltage, boolean isNailed) {
         this.voltage = voltage;
         this.isNailed = isNailed;
     }
@@ -22,19 +18,11 @@ public class NorwegianParrot extends Parrot{
         return Math.min(24.0, voltage * getBaseSpeed());
     }
 
-    protected double getLoadFactor() {
-        return 9.0;
-    }
-
     protected double getBaseSpeed() {
         return 12.0;
     }
 
     public String getCry() {
-        return switch (type) {
-            case EUROPEAN -> "Sqoork!";
-            case AFRICAN -> "Sqaark!";
-            case NORWEGIAN_BLUE -> voltage > 0 ? "Bzzzzzz" : "...";
-        };
+        return voltage > 0 ? "Bzzzzzz" : "...";
     }
 }
