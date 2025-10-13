@@ -1,6 +1,6 @@
 package parrot;
 
-public class AfricanParrot extends Parrot{
+public class AfricanParrot implements Parrot {
 
     protected int numberOfCoconuts;
 

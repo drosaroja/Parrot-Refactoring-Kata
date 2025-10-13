@@ -1,6 +1,6 @@
 package parrot;
 
-public class NorwegianParrot extends Parrot{
+public class NorwegianParrot implements Parrot {
 
     protected double voltage;
     protected boolean isNailed;

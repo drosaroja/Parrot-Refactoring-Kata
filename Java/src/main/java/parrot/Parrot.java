@@ -1,8 +1,8 @@
 package parrot;
 
-public abstract class Parrot {
+public interface Parrot {
 
-    public abstract double getSpeed();
+    double getSpeed();
 
-    public abstract String getCry();
+    String getCry();
 }
