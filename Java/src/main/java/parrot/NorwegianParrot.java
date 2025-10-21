@@ -2,8 +2,8 @@ package parrot;
 
 public class NorwegianParrot implements Parrot {
 
-    private double voltage;
-    private boolean isNailed;
+    private final double voltage;
+    private final boolean isNailed;
 
     public NorwegianParrot(double voltage, boolean isNailed) {
         this.isNailed = isNailed;
@@ -20,11 +20,11 @@ public class NorwegianParrot implements Parrot {
         return voltage > 0 ? "Bzzzzzz" : "...";
     }
 
-    protected double getBaseSpeed(double voltage) {
+    private double getBaseSpeed(double voltage) {
         return Math.min(24.0, voltage * getBaseSpeed());
     }
 
-    protected double getBaseSpeed() {
+    private double getBaseSpeed() {
         return 12.0;
     }
 }

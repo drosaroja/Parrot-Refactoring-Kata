@@ -12,7 +12,7 @@ public class EuropeanParrot implements Parrot {
         return "Sqoork!";
     }
 
-    protected double getBaseSpeed() {
+    private double getBaseSpeed() {
         return 12.0;
     }
 }
