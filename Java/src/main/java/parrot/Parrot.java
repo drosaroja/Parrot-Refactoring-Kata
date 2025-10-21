@@ -2,10 +2,6 @@ package parrot;
 
 public abstract class Parrot {
 
-   protected Parrot() {
-
-    }
-
     public static Parrot createParrot(ParrotTypeEnum type, int numberOfCoconuts, double voltage, boolean isNailed) {
         return switch (type) {
             case EUROPEAN -> new EuropeanParrot();
