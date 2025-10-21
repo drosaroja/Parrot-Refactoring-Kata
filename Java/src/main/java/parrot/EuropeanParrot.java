@@ -2,9 +2,6 @@ package parrot;
 
 public class EuropeanParrot extends Parrot {
 
-    protected EuropeanParrot() {
-    }
-
     @Override
     public double getSpeed() {
         return getBaseSpeed();

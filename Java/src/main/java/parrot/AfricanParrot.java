@@ -4,7 +4,7 @@ public class AfricanParrot extends Parrot {
 
     private final int numberOfCoconuts;
 
-    protected AfricanParrot(int numberOfCoconuts, double voltage, boolean isNailed) {
+    public AfricanParrot(int numberOfCoconuts) {
         this.numberOfCoconuts = numberOfCoconuts;
     }
 
