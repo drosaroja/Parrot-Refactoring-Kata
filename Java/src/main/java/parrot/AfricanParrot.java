@@ -18,4 +18,8 @@ public class AfricanParrot extends Parrot {
     public String getCry() {
         return "Sqaark!";
     }
+
+    protected double getBaseSpeed() {
+        return 12.0;
+    }
 }

@@ -22,9 +22,5 @@ public abstract class Parrot {
         return 9.0;
     }
 
-    protected double getBaseSpeed() {
-        return 12.0;
-    }
-
     public abstract String getCry();
 }
