@@ -2,7 +2,7 @@ package parrot;
 
 public abstract class Parrot {
 
-   protected Parrot(ParrotTypeEnum type, int numberOfCoconuts, double voltage, boolean isNailed) {
+   protected Parrot() {
 
     }
 
@@ -17,10 +17,6 @@ public abstract class Parrot {
 
 
     public abstract double getSpeed();
-
-    protected double getLoadFactor() {
-        return 9.0;
-    }
 
     public abstract String getCry();
 }

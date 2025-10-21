@@ -5,7 +5,7 @@ public class AfricanParrot extends Parrot {
     private final int numberOfCoconuts;
 
     protected AfricanParrot(int numberOfCoconuts, double voltage, boolean isNailed) {
-        super(ParrotTypeEnum.AFRICAN, numberOfCoconuts, voltage, isNailed);
+        super();
         this.numberOfCoconuts = numberOfCoconuts;
     }
 
@@ -21,5 +21,9 @@ public class AfricanParrot extends Parrot {
 
     protected double getBaseSpeed() {
         return 12.0;
+    }
+
+    protected double getLoadFactor() {
+        return 9.0;
     }
 }
