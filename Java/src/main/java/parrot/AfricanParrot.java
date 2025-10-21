@@ -1,8 +1,19 @@
 package parrot;
 
 public class AfricanParrot extends Parrot {
+
+    private final ParrotTypeEnum type;
+    private final int numberOfCoconuts;
+    private final double voltage;
+    private final boolean isNailed;
+
     protected AfricanParrot(ParrotTypeEnum type, int numberOfCoconuts, double voltage, boolean isNailed) {
         super(type, numberOfCoconuts, voltage, isNailed);
+
+        this.type = type;
+        this.numberOfCoconuts = numberOfCoconuts;
+        this.voltage = voltage;
+        this.isNailed = isNailed;
     }
 
     @Override
