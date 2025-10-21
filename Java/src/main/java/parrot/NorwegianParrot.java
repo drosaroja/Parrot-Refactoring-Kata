@@ -2,8 +2,6 @@ package parrot;
 
 public class NorwegianParrot extends Parrot {
 
-    private ParrotTypeEnum type;
-    private int numberOfCoconuts;
     private double voltage;
     private boolean isNailed;
 
