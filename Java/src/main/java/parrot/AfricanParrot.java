@@ -18,11 +18,11 @@ public class AfricanParrot implements Parrot {
         return "Sqaark!";
     }
 
-    protected double getBaseSpeed() {
+    private double getBaseSpeed() {
         return 12.0;
     }
 
-    protected double getLoadFactor() {
+    private double getLoadFactor() {
         return 9.0;
     }
 }
