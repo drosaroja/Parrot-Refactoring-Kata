@@ -2,16 +2,8 @@ package parrot;
 
 public abstract class Parrot {
 
-    protected ParrotTypeEnum type;
-    protected int numberOfCoconuts;
-    protected double voltage;
-    protected boolean isNailed;
+   protected Parrot(ParrotTypeEnum type, int numberOfCoconuts, double voltage, boolean isNailed) {
 
-    protected Parrot(ParrotTypeEnum type, int numberOfCoconuts, double voltage, boolean isNailed) {
-        this.type = type;
-        this.numberOfCoconuts = numberOfCoconuts;
-        this.voltage = voltage;
-        this.isNailed = isNailed;
     }
 
     public static Parrot createParrot(ParrotTypeEnum type, int numberOfCoconuts, double voltage, boolean isNailed) {
