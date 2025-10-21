@@ -10,7 +10,7 @@ public abstract class Parrot {
         return switch (type) {
             case EUROPEAN -> new EuropeanParrot();
             case AFRICAN -> new AfricanParrot(numberOfCoconuts);
-            case NORWEGIAN_BLUE -> new NorwegianParrot(numberOfCoconuts, voltage, isNailed);
+            case NORWEGIAN_BLUE -> new NorwegianParrot(voltage, isNailed);
         };
 
     }

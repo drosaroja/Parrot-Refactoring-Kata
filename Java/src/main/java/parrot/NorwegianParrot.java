@@ -5,7 +5,7 @@ public class NorwegianParrot extends Parrot {
     private double voltage;
     private boolean isNailed;
 
-    protected NorwegianParrot(int numberOfCoconuts, double voltage, boolean isNailed) {
+    public NorwegianParrot(double voltage, boolean isNailed) {
         this.isNailed = isNailed;
         this.voltage = voltage;
     }
