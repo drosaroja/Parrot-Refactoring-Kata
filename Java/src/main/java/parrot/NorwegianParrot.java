@@ -20,4 +20,8 @@ public class NorwegianParrot extends Parrot {
     public String getCry() {
         return voltage > 0 ? "Bzzzzzz" : "...";
     }
+
+    protected double getBaseSpeed(double voltage) {
+        return Math.min(24.0, voltage * getBaseSpeed());
+    }
 }
